@@ -7,7 +7,7 @@ Este repositorio reúne mis principales proyectos desarrollados en ingeniería i
 ## 🔹 Inteligencia Artificial: Algoritmos Bio-Inspirados y Optimización Computacional
 - [Spider Swarm Optimizer](https://github.com/MaestroOogway/SSA-IA)  
   Implementación en Python del algoritmo bio-inspirado de la araña social para resolver problemas de restricción.
-- [Spider Swarm Optimizer](https://github.com/MaestroOogway/BOA-TSAM)  
+- [BOA Swarm Optimizer](https://github.com/MaestroOogway/BOA-TSAM)  
   Implementación en Python del algoritmo bio-inspirado del bobcat para resolver problemas de asignación de microhubs en un contexto logístico.
 
 ---
