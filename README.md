@@ -16,6 +16,8 @@ Este repositorio reúne mis principales proyectos desarrollados en ingeniería i
 - [Agent Emotion Model](https://github.com/MaestroOogway/DEVS_Smart_Auction)  
   Este repositorio contiene el modelo del sistema de compras inteligente autónomo bajo el formalismo DEVS para simular un escenario de subasta con múltiples agentes afectivos y racionales.
 
+- [Agent Social Network](https://github.com/MaestroOogway/ABMSocialNetwork/tree/dev)
+  Este repositorio contiene un modelo de sistema basado en agentes para estudiar la difusión de noticias falsas y verdaderasen redes sociales. Se utilizan agentes de distintos perfiles (escépticos y susceptibles) junto con noticias verdaderas y falsas. La red se construye mediante el uso de grafos utilizando una arquitectura real extraída de una BBDD online.
 ---
 
 ## 🔹 Propotipo de Videojuego
